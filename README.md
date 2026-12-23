@@ -3,7 +3,7 @@
 A static study website with keyword search, a linked topic index and answer-structure guides. It needs no server.
 
 ## View it
-Live site: https://finwisenotes-ebon.vercel.app
+Live site: https://finwisenotes1.vercel.app
 
 To view it offline, open `index.html` in a browser.
 
