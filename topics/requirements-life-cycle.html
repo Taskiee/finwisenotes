@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Requirements life cycle and traceability | Finwise Notes</title><meta name="claude:search" content="Trace, maintain, prioritise, assess and approve, with a worked traceability matrix."><meta name="description" content="Trace, maintain, prioritise, assess and approve, with a worked traceability matrix.">
+<script>try{for(const k of["theme","accent"]){const v=localStorage.getItem("site-"+k);if(v)document.documentElement.dataset[k]=v}}catch{}</script><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-root="../"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Finwise Notes</a><nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../topic-index.html">Index</a><a href="../topics/answer-structure.html">Answer guide</a><a href="../topic-index.html#current-topics-2026">Current topics</a><a href="../topics/question-bank.html">Questions</a><a href="../topics/key-figures.html">Key figures</a><a href="../topics/glossary.html">Glossary</a><a href="../index.html#ask">Disclosure demo</a></nav>
+<div class="find"><input type="search" id="q" aria-label="Search all topics" placeholder="Search topics" autocomplete="off"></div><details class="theme"><summary>Theme</summary><div class="theme-box"><fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="light"><span>Light</span></label><label><input type="radio" name="mode" value="dark"><span>Dark</span></label><label><input type="radio" name="mode" value="night"><span>Night</span></label><label><input type="radio" name="mode" value="auto"><span>Auto</span></label></fieldset><fieldset><legend>Colour</legend><label><input type="radio" name="accent" value="teal"><span class=sw data-sw=teal>Teal</span></label><label><input type="radio" name="accent" value="blue"><span class=sw data-sw=blue>Blue</span></label><label><input type="radio" name="accent" value="green"><span class=sw data-sw=green>Green</span></label><label><input type="radio" name="accent" value="plum"><span class=sw data-sw=plum>Plum</span></label><label><input type="radio" name="accent" value="sand"><span class=sw data-sw=sand>Sand</span></label></fieldset></div></details></div>
+<div id="results" hidden><div class="wrap"><p id="count" role="status"></p><ul></ul></div></div></header>
+<main id="main"><div class="pagehead"><div class="wrap"><p class="crumb"><a href="../topic-index.html">Index</a> / <a href="../topic-index.html#business-analysis">Business analysis</a> / Session 13</p><h1>Requirements life cycle and traceability</h1><p>Trace, maintain, prioritise, assess and approve, with a worked traceability matrix.</p></div></div>
+<div class="wrap page"><article><p class=lead>Requirements life cycle management keeps requirements accurate and connected to business value from creation to retirement. Traceability is its core, since it shows why each feature exists and what breaks when something changes.</p>
+<h2 id="the-five-tasks">The five tasks</h2>
+<figure class=d><ol class=flow><li><b>Trace</b>Link need, requirement, design and test</li><li><b>Maintain</b>Keep accurate and reusable</li><li><b>Prioritise</b>Rank by value, risk, cost and urgency</li><li><b>Assess changes</b>Study the impact before deciding</li><li><b>Approve</b>Agree through governance</li></ol><p class=loopback>and the cycle repeats</p></figure>
+
+<p>The cycle repeats. It is not a one-way process.</p>
+<h2 id="requirements-traceability-matrix">Requirements traceability matrix</h2>
+<div class="tw wide"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Business need</th>
+<th>Requirement</th>
+<th>Design</th>
+<th>Test</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>Cut onboarding time</td>
+<td>Verify identity digitally</td>
+<td>Aadhaar e-KYC API</td>
+<td>T1: under 3 minutes</td>
+<td>Must</td>
+<td>Approved</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>Reduce fraud</td>
+<td>Detect duplicate applicants</td>
+<td>Device and PAN match</td>
+<td>T2: duplicate rejected</td>
+<td>Must</td>
+<td>In build</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>Widen access</td>
+<td>Regional-language interface</td>
+<td>Language module</td>
+<td>T3: five languages</td>
+<td>Should</td>
+<td>Draft</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Illustrative example.</em></p>
+<p><strong>Forward tracing</strong> checks that every need is built and tested. <strong>Backward tracing</strong> finds features nobody asked for.</p>
+<h2 id="prioritisation-methods">Prioritisation methods</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+<th>Use when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MoSCoW</td>
+<td>Must, should, could, won't</td>
+<td>Quick agreement needed</td>
+</tr>
+<tr>
+<td>Value versus effort</td>
+<td>Two-by-two grid</td>
+<td>Limited capacity</td>
+</tr>
+<tr>
+<td>Weighted scoring</td>
+<td>Score against criteria</td>
+<td>Decision must be defensible</td>
+</tr>
+<tr>
+<td>Kano</td>
+<td>Basic, performance, delight</td>
+<td>Customer experience</td>
+</tr>
+</tbody>
+</table></div>
+<p>Regulatory requirements are always <em>must</em>.</p>
+<h2 id="assessing-a-change-request">Assessing a change request</h2>
+<p>Check impact on benefit, cost, schedule, other requirements, risk and compliance. Then recommend to approve, defer or reject, with reasons.</p>
+<h2 id="how-to-answer-on-this-topic">How to answer on this topic</h2>
+<p><strong>Likely question:</strong> <em>A regulator changes disclosure rules midway through a lending app project. How should the business analyst respond?</em></p>
+<dl class=outline><div><dt>Context</dt><dd>A mandatory external change</dd></div><div><dt>Trace</dt><dd>Use the matrix to find affected designs and tests</dd></div><div><dt>Assess</dt><dd>Cost, time and compliance impact</dd></div><div><dt>Prioritise</dt><dd>Move to must; defer a could item</dd></div><div><dt>Approve</dt><dd>Governance sign-off and new baseline</dd></div><div><dt>Judgement</dt><dd>Traceability turns a crisis into a calculation</dd></div></dl>
+
+<p><strong>Conclusion you can adapt:</strong> Requirements will change. The discipline is knowing the cost of each change before agreeing to it.</p><p class="src">Sources: General business analysis knowledge, following the structure of the BABOK Guide. No course reading for this session was supplied, so check terms against your class material.</p><div class="pn"><a href="elicitation.html">Previous: Elicitation and collaboration</a><a href="strategy-analysis.html">Next: Strategy analysis: current to future state</a></div></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#the-five-tasks">The five tasks</a><a href="#requirements-traceability-matrix">Requirements traceability matrix</a><a href="#prioritisation-methods">Prioritisation methods</a><a href="#assessing-a-change-request">Assessing a change request</a><a href="#how-to-answer-on-this-topic">How to answer on this topic</a></nav></div></main>
+<footer><div class="wrap"><p>Student study notes for the course Fintech and the Platform Economy. Summaries are in our own words; check the original readings before quoting.</p><p><a href="../topic-index.html">Index of all topics</a></p></div></footer>
+<script src="../assets/search-index.js"></script><script src="../assets/search.js"></script><script src="../assets/theme.js"></script></body></html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment security: tokenisation, EMV and e-RUPI | Finwise Notes</title><meta name="claude:search" content="How tokens, chip cards and purpose-bound vouchers cut fraud and leakage."><meta name="description" content="How tokens, chip cards and purpose-bound vouchers cut fraud and leakage.">
+<script>try{for(const k of["theme","accent"]){const v=localStorage.getItem("site-"+k);if(v)document.documentElement.dataset[k]=v}}catch{}</script><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-root="../"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Finwise Notes</a><nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../topic-index.html">Index</a><a href="../topics/answer-structure.html">Answer guide</a><a href="../topic-index.html#current-topics-2026">Current topics</a><a href="../topics/question-bank.html">Questions</a><a href="../topics/key-figures.html">Key figures</a><a href="../topics/glossary.html">Glossary</a><a href="../index.html#ask">Disclosure demo</a></nav>
+<div class="find"><input type="search" id="q" aria-label="Search all topics" placeholder="Search topics" autocomplete="off"></div><details class="theme"><summary>Theme</summary><div class="theme-box"><fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="light"><span>Light</span></label><label><input type="radio" name="mode" value="dark"><span>Dark</span></label><label><input type="radio" name="mode" value="night"><span>Night</span></label><label><input type="radio" name="mode" value="auto"><span>Auto</span></label></fieldset><fieldset><legend>Colour</legend><label><input type="radio" name="accent" value="teal"><span class=sw data-sw=teal>Teal</span></label><label><input type="radio" name="accent" value="blue"><span class=sw data-sw=blue>Blue</span></label><label><input type="radio" name="accent" value="green"><span class=sw data-sw=green>Green</span></label><label><input type="radio" name="accent" value="plum"><span class=sw data-sw=plum>Plum</span></label><label><input type="radio" name="accent" value="sand"><span class=sw data-sw=sand>Sand</span></label></fieldset></div></details></div>
+<div id="results" hidden><div class="wrap"><p id="count" role="status"></p><ul></ul></div></div></header>
+<main id="main"><div class="pagehead"><div class="wrap"><p class="crumb"><a href="../topic-index.html">Index</a> / <a href="../topic-index.html#payments">Payments</a> / Session 4</p><h1>Payment security: tokenisation, EMV and e-RUPI</h1><p>How tokens, chip cards and purpose-bound vouchers cut fraud and leakage.</p></div></div>
+<div class="wrap page"><article><p class=lead>Payment security works by making stolen data useless. Tokenisation replaces the card number, EMV creates a one-time code, and e-RUPI ties money to a person and a purpose.</p>
+<h2 id="tokenisation">Tokenisation</h2>
+<figure class=d><figcaption>How a card is tokenised</figcaption><ol class=flow><li><b>Request</b>Cardholder asks through the token requestor's app</li><li><b>Forward</b>Requestor passes it to the card network</li><li><b>Consent</b>Card issuer approves</li><li><b>Token issued</b>Unique to card, requestor and device</li><li><b>Payment</b>Merchant sees the token, never the card number</li></ol></figure>
+
+<ul>
+<li>Only authorised <strong>card networks</strong> tokenise and de-tokenise.</li>
+<li>The requestor cannot store the card number or any card detail.</li>
+<li>It is free and voluntary, and the customer can set limits.</li>
+<li>Additional factor authentication still applies.</li>
+</ul>
+<h2 id="emv-chip-cards">EMV chip cards</h2>
+<p>EMV stands for Europay, Mastercard and Visa. The chip generates a unique code for each transaction, so copied data cannot be reused.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Magnetic stripe</th>
+<th>EMV chip</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data</td>
+<td>Static</td>
+<td>Unique code per transaction</td>
+</tr>
+<tr>
+<td>Cloning</td>
+<td>Easy</td>
+<td>Nearly impossible</td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>Signature, visual check</td>
+<td>Cryptographic, with PIN or signature</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Static data authentication</strong> is the basic method. <strong>Dynamic data authentication</strong> is stronger, works offline and protects against skimming.</p>
+<p>US counterfeit fraud by value fell 87% between September 2015 and March 2019. By end-2024 there were over 14.7 billion EMV cards. The weakness is card-not-present fraud, which the chip does not stop on its own.</p>
+<p>India's timeline: RBI mandated migration in August 2015, with chip-and-PIN only from 1 January 2019.</p>
+<h2 id="rbi-s-customer-protection-measures">RBI's customer protection measures</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Additional factor authentication (2009)</td>
+<td>Secures online card payments</td>
+</tr>
+<tr>
+<td>Transaction alerts</td>
+<td>Early detection</td>
+</tr>
+<tr>
+<td>Card on/off switches (October 2020)</td>
+<td>Customer control</td>
+</tr>
+<tr>
+<td>Turnaround-time framework (September 2019)</td>
+<td>Automatic reversal and compensation for failed payments</td>
+</tr>
+<tr>
+<td>Data stored only in India (April 2018)</td>
+<td>Supervisory access</td>
+</tr>
+<tr>
+<td>Positive Pay (January 2021)</td>
+<td>Checks cheques of ₹50,000 and above</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="e-rupi">e-RUPI</h2>
+<p>A prepaid voucher sent by SMS or QR code to a beneficiary's phone. It is <strong>person-specific and purpose-specific</strong>, built by NPCI on UPI, and described in class as a precursor to a central bank digital currency.</p>
+<ul>
+<li>Needs no bank account, app or internet connection, so feature phones work.</li>
+<li>Single use and non-transferable, with a proposed limit of ₹10,000.</li>
+<li>Pays the provider only after the service is delivered, which reduces leakage.</li>
+<li>Sponsors can be government or corporate.</li>
+</ul>
+<h2 id="how-to-answer-on-this-topic">How to answer on this topic</h2>
+<p><strong>Likely question:</strong> <em>Discuss how technology can reduce payment fraud without reducing convenience.</em></p>
+<dl class=outline><div><dt>Context</dt><dd>Fraud grows with digital use</dd></div><div><dt>Mechanism</dt><dd>Tokenisation flow and dynamic EMV codes</dd></div><div><dt>Evidence</dt><dd>87% fall in US counterfeit fraud</dd></div><div><dt>Limits</dt><dd>Fraud shifts to online and social engineering</dd></div><div><dt>Recommendation</dt><dd>Layered security: token, risk-based authentication, alerts, education</dd></div><div><dt>Judgement</dt><dd>Security that the user does not notice gets adopted</dd></div></dl>
+
+<p><strong>Conclusion you can adapt:</strong> Technology has largely solved counterfeit cards. The remaining risk is the customer being deceived, which needs process and education.</p><p class="src">Sources: FT26-04; RBI, Payment and Settlement Systems in India 2010–20</p><div class="pn"><a href="payments-in-india.html">Previous: India&#x27;s payment systems and UPI</a><a href="cross-border-and-blockchain.html">Next: Cross-border payments, blockchain and digital currency</a></div></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#tokenisation">Tokenisation</a><a href="#emv-chip-cards">EMV chip cards</a><a href="#rbi-s-customer-protection-measures">RBI&#x27;s customer protection measures</a><a href="#e-rupi">e-RUPI</a><a href="#how-to-answer-on-this-topic">How to answer on this topic</a></nav></div></main>
+<footer><div class="wrap"><p>Student study notes for the course Fintech and the Platform Economy. Summaries are in our own words; check the original readings before quoting.</p><p><a href="../topic-index.html">Index of all topics</a></p></div></footer>
+<script src="../assets/search-index.js"></script><script src="../assets/search.js"></script><script src="../assets/theme.js"></script></body></html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business analysis techniques: which to use when | Finwise Notes</title><meta name="claude:search" content="A selection guide with purpose, output and a fintech example for each technique."><meta name="description" content="A selection guide with purpose, output and a fintech example for each technique.">
+<script>try{for(const k of["theme","accent"]){const v=localStorage.getItem("site-"+k);if(v)document.documentElement.dataset[k]=v}}catch{}</script><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-root="../"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Finwise Notes</a><nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../topic-index.html">Index</a><a href="../topics/answer-structure.html">Answer guide</a><a href="../topic-index.html#current-topics-2026">Current topics</a><a href="../topics/question-bank.html">Questions</a><a href="../topics/key-figures.html">Key figures</a><a href="../topics/glossary.html">Glossary</a><a href="../index.html#ask">Disclosure demo</a></nav>
+<div class="find"><input type="search" id="q" aria-label="Search all topics" placeholder="Search topics" autocomplete="off"></div><details class="theme"><summary>Theme</summary><div class="theme-box"><fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="light"><span>Light</span></label><label><input type="radio" name="mode" value="dark"><span>Dark</span></label><label><input type="radio" name="mode" value="night"><span>Night</span></label><label><input type="radio" name="mode" value="auto"><span>Auto</span></label></fieldset><fieldset><legend>Colour</legend><label><input type="radio" name="accent" value="teal"><span class=sw data-sw=teal>Teal</span></label><label><input type="radio" name="accent" value="blue"><span class=sw data-sw=blue>Blue</span></label><label><input type="radio" name="accent" value="green"><span class=sw data-sw=green>Green</span></label><label><input type="radio" name="accent" value="plum"><span class=sw data-sw=plum>Plum</span></label><label><input type="radio" name="accent" value="sand"><span class=sw data-sw=sand>Sand</span></label></fieldset></div></details></div>
+<div id="results" hidden><div class="wrap"><p id="count" role="status"></p><ul></ul></div></div></header>
+<main id="main"><div class="pagehead"><div class="wrap"><p class="crumb"><a href="../topic-index.html">Index</a> / <a href="../topic-index.html#business-analysis">Business analysis</a> / Session 18</p><h1>Business analysis techniques: which to use when</h1><p>A selection guide with purpose, output and a fintech example for each technique.</p></div></div>
+<div class="wrap page"><article><p class=lead>Choose a technique by the decision it supports, not by familiarity. Two or three well-applied techniques beat a list of ten.</p>
+<h2 id="technique-selection-matrix">Technique selection matrix</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Technique</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Understand the environment</td>
+<td>PESTLE, SWOT, Porter's five forces</td>
+<td>Strategic position</td>
+</tr>
+<tr>
+<td>Find causes</td>
+<td>Five whys, fishbone</td>
+<td>Root cause</td>
+</tr>
+<tr>
+<td>Map work</td>
+<td>Process map, SIPOC</td>
+<td>Bottlenecks</td>
+</tr>
+<tr>
+<td>Capture needs</td>
+<td>User stories, use cases</td>
+<td>Requirements</td>
+</tr>
+<tr>
+<td>Decide</td>
+<td>Decision matrix, decision tree</td>
+<td>Ranked options</td>
+</tr>
+<tr>
+<td>Prioritise</td>
+<td>MoSCoW, Kano</td>
+<td>Ordered backlog</td>
+</tr>
+<tr>
+<td>Justify</td>
+<td>Cost–benefit, NPV</td>
+<td>Business case</td>
+</tr>
+<tr>
+<td>Control risk</td>
+<td>Risk register</td>
+<td>Mitigation plan</td>
+</tr>
+<tr>
+<td>Measure</td>
+<td>Balanced scorecard, KPIs</td>
+<td>Performance view</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="swot-a-traditional-bank-facing-fintechs">SWOT: a traditional bank facing fintechs</h2>
+<figure class=d><figcaption>SWOT</figcaption><div class=mx><div><b>Strengths</b><small>Internal</small><br>Trust, deposits, licence</div><div><b>Weaknesses</b><small>Internal</small><br>Legacy systems, slow decisions</div><div><b>Opportunities</b><small>External</small><br>Partnerships, payment data, co-lending</div><div><b>Threats</b><small>External</small><br>Platforms owning the customer, margin pressure</div></div></figure>
+
+<p>Turn it into strategy by pairing: <em>use trust (S) to win co-lending partners (O)</em>.</p>
+<h2 id="root-cause-why-do-customers-abandon-kyc">Root cause: why do customers abandon KYC?</h2>
+<figure class=d><figcaption>Five whys</figcaption><ol class=flow><li><b>Why abandon?</b>The process takes 20 minutes</li><li><b>Why so long?</b>Documents are uploaded twice</li><li><b>Why twice?</b>Two systems store them separately</li><li><b>Why separate?</b>They were bought by different teams</li><li><b>Why?</b>No one owns end-to-end onboarding</li></ol></figure>
+
+<p>The fix is ownership and integration, not a better-looking screen.</p>
+<h2 id="risk-register-format">Risk register format</h2>
+<div class="tw wide"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Likelihood</th>
+<th>Impact</th>
+<th>Response</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data breach</td>
+<td>Medium</td>
+<td>High</td>
+<td>Encrypt, test, monitor</td>
+<td>CISO</td>
+</tr>
+<tr>
+<td>Vendor failure</td>
+<td>Low</td>
+<td>High</td>
+<td>Exit plan, second supplier</td>
+<td>Procurement</td>
+</tr>
+<tr>
+<td>Low adoption</td>
+<td>Medium</td>
+<td>Medium</td>
+<td>Pilot, incentives, assisted support</td>
+<td>Product</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="business-model-canvas-in-one-line-each">Business model canvas in one line each</h2>
+<p>Customer segments, value proposition, channels, relationships, revenue, key resources, key activities, partners, costs. Use it to compare two fintech models quickly.</p>
+<h2 id="how-to-answer-on-this-topic">How to answer on this topic</h2>
+<p><strong>Likely question:</strong> <em>Select and apply suitable techniques to improve a bank's loan approval process.</em></p>
+<dl class=outline><div><dt>Problem</dt><dd>Slow approval, high drop-off</dd></div><div><dt>Choice</dt><dd>Process map, five whys, decision matrix, with reasons</dd></div><div><dt>Application</dt><dd>Apply each briefly to the case</dd></div><div><dt>Finding</dt><dd>Duplicate checks and unclear ownership</dd></div><div><dt>Recommendation</dt><dd>Single data capture and tiered approval</dd></div><div><dt>Measures</dt><dd>Approval time, completion, delinquency</dd></div></dl>
+
+<p><strong>Conclusion you can adapt:</strong> A technique is worth using only if its output would change the decision.</p><p class="src">Sources: General business analysis knowledge, following the structure of the BABOK Guide. No course reading for this session was supplied, so check terms against your class material.</p><div class="pn"><a href="ba-competencies.html">Previous: Key competencies of a business analyst</a><a href="answer-structure.html">Next: How to structure a 20-mark answer</a></div></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#technique-selection-matrix">Technique selection matrix</a><a href="#swot-a-traditional-bank-facing-fintechs">SWOT: a traditional bank facing fintechs</a><a href="#root-cause-why-do-customers-abandon-kyc">Root cause: why do customers abandon KYC?</a><a href="#risk-register-format">Risk register format</a><a href="#business-model-canvas-in-one-line-each">Business model canvas in one line each</a><a href="#how-to-answer-on-this-topic">How to answer on this topic</a></nav></div></main>
+<footer><div class="wrap"><p>Student study notes for the course Fintech and the Platform Economy. Summaries are in our own words; check the original readings before quoting.</p><p><a href="../topic-index.html">Index of all topics</a></p></div></footer>
+<script src="../assets/search-index.js"></script><script src="../assets/search.js"></script><script src="../assets/theme.js"></script></body></html>

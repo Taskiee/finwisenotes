@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India&#x27;s payment systems and UPI | Finwise Notes</title><meta name="claude:search" content="RBI&#x27;s architecture, each payment rail compared, UPI&#x27;s design, and what still holds digital payments back."><meta name="description" content="RBI&#x27;s architecture, each payment rail compared, UPI&#x27;s design, and what still holds digital payments back.">
+<script>try{for(const k of["theme","accent"]){const v=localStorage.getItem("site-"+k);if(v)document.documentElement.dataset[k]=v}}catch{}</script><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-root="../"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Finwise Notes</a><nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../topic-index.html">Index</a><a href="../topics/answer-structure.html">Answer guide</a><a href="../topic-index.html#current-topics-2026">Current topics</a><a href="../topics/question-bank.html">Questions</a><a href="../topics/key-figures.html">Key figures</a><a href="../topics/glossary.html">Glossary</a><a href="../index.html#ask">Disclosure demo</a></nav>
+<div class="find"><input type="search" id="q" aria-label="Search all topics" placeholder="Search topics" autocomplete="off"></div><details class="theme"><summary>Theme</summary><div class="theme-box"><fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="light"><span>Light</span></label><label><input type="radio" name="mode" value="dark"><span>Dark</span></label><label><input type="radio" name="mode" value="night"><span>Night</span></label><label><input type="radio" name="mode" value="auto"><span>Auto</span></label></fieldset><fieldset><legend>Colour</legend><label><input type="radio" name="accent" value="teal"><span class=sw data-sw=teal>Teal</span></label><label><input type="radio" name="accent" value="blue"><span class=sw data-sw=blue>Blue</span></label><label><input type="radio" name="accent" value="green"><span class=sw data-sw=green>Green</span></label><label><input type="radio" name="accent" value="plum"><span class=sw data-sw=plum>Plum</span></label><label><input type="radio" name="accent" value="sand"><span class=sw data-sw=sand>Sand</span></label></fieldset></div></details></div>
+<div id="results" hidden><div class="wrap"><p id="count" role="status"></p><ul></ul></div></div></header>
+<main id="main"><div class="pagehead"><div class="wrap"><p class="crumb"><a href="../topic-index.html">Index</a> / <a href="../topic-index.html#payments">Payments</a> / Session 4</p><h1>India&#x27;s payment systems and UPI</h1><p>RBI&#x27;s architecture, each payment rail compared, UPI&#x27;s design, and what still holds digital payments back.</p></div></div>
+<div class="wrap page"><article><p class=lead>India built its payment system through public institutions, bank-led rules and interoperability, then let non-bank apps compete on top. That sequence, more than any single app, explains UPI's scale.</p>
+<h2 id="the-institutions">The institutions</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RBI</td>
+<td>Regulator, supervisor, operator of RTGS and NEFT; powers from the Payment and Settlement Systems Act, 2007</td>
+</tr>
+<tr>
+<td>BPSS</td>
+<td>Highest policy body on payments, chaired by the RBI Governor</td>
+</tr>
+<tr>
+<td>NPCI</td>
+<td>Umbrella body for retail payments, incorporated December 2008, not-for-profit</td>
+</tr>
+<tr>
+<td>CCIL</td>
+<td>Clearing for government securities, forex and derivatives; set up 2001</td>
+</tr>
+<tr>
+<td>IDRBT</td>
+<td>Banking technology research; set up 1996</td>
+</tr>
+</tbody>
+</table></div>
+<p>Under Section 4 of the Act, no one other than RBI may operate a payment system without RBI's authorisation.</p>
+<h2 id="payment-rails-compared">Payment rails compared</h2>
+<div class="tw wide"><table>
+<thead>
+<tr>
+<th>Rail</th>
+<th>Settlement</th>
+<th>Best for</th>
+<th>Key fact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RTGS</td>
+<td>Real time, gross, in RBI's books</td>
+<td>Large value</td>
+<td>24x7 since 14 December 2020</td>
+</tr>
+<tr>
+<td>NEFT</td>
+<td>48 half-hourly batches</td>
+<td>Any value</td>
+<td>24x7 since December 2019; no charge online for savings accounts</td>
+</tr>
+<tr>
+<td>IMPS</td>
+<td>Real time to customer, deferred net between banks</td>
+<td>Instant retail</td>
+<td>Launched 2010</td>
+</tr>
+<tr>
+<td>UPI</td>
+<td>Real time to customer</td>
+<td>P2P and merchant payments</td>
+<td>Launched 2016; uses a virtual payment address</td>
+</tr>
+<tr>
+<td>AePS</td>
+<td>Aadhaar biometric at a micro-ATM</td>
+<td>Cash access through agents</td>
+<td>Since January 2011</td>
+</tr>
+<tr>
+<td>NACH / APBS</td>
+<td>Bulk</td>
+<td>Salaries, EMIs, benefit transfers</td>
+<td>APBS uses the Aadhaar number</td>
+</tr>
+<tr>
+<td>PPIs</td>
+<td>Prepaid value</td>
+<td>Wallets and cards</td>
+<td>Closed, semi-closed and open types</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Limits and participation rules in the RBI booklet are as of 2020–21. Check current RBI rules before quoting a limit.</em></p>
+<h2 id="how-a-upi-payment-works">How a UPI payment works</h2>
+<figure class=d><figcaption>UPI architecture</figcaption><ol class=flow><li><b>Payer app</b>Bank app or third-party app such as Google Pay</li><li><b>Payer's PSP bank</b>Validates the device and passes the request</li><li><b>NPCI switch</b>Routes between banks and handles settlement</li><li><b>Issuer bank</b>Checks the UPI PIN and debits the payer</li><li><b>Beneficiary bank</b>Credits the payee at once</li></ol></figure>
+
+<p>A virtual payment address avoids sharing account details. Device binding plus a UPI PIN provides two factors. Operational and financial liability stays with the bank; the app is only the customer interface.</p>
+<h2 id="what-the-numbers-show">What the numbers show</h2>
+<p>RBI data for FY 2025–26, as shown in class:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Figure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UPI transactions</td>
+<td>About 24,162 crore</td>
+</tr>
+<tr>
+<td>UPI value</td>
+<td>About ₹314 lakh crore</td>
+</tr>
+<tr>
+<td>UPI share of retail volume</td>
+<td>About 86% (calculated)</td>
+</tr>
+<tr>
+<td>Average UPI transaction</td>
+<td>About ₹1,300 (calculated)</td>
+</tr>
+<tr>
+<td>RTGS share of total payment value</td>
+<td>About 68% (calculated)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this means:</strong> UPI owns frequency and RTGS owns value. App share is concentrated: PhonePe about 45%, Google Pay about 35%, Paytm about 7%.</p>
+<p>Paper clearing fell from 60% of retail volume in 2010–11 to 3% in 2019–20. RBI's Digital Payments Index, set at 100 for March 2018, reached 207.84 by March 2020.</p>
+<h2 id="what-is-new-since-the-readings">What is new since the readings</h2>
+<p>UPI handled 24.5 billion payments worth ₹29.8 lakh crore in August 2026. A 0.4% merchant fee now applies above ₹2,000, and PhonePe and Google Pay still hold about 77% of volume. See <a href="upi-economics-2026.html">UPI's business model</a>, <a href="payment-fraud.html">payment fraud</a> and <a href="upi-global.html">UPI abroad</a>.</p>
+<h2 id="why-the-model-worked">Why the model worked</h2>
+<ol>
+<li><strong>Bank-led trust plus non-bank innovation.</strong> Banks handle funds; fintechs build the experience.</li>
+<li><strong>Interoperability.</strong> Any app, any bank, any QR code.</li>
+<li><strong>Low-cost acceptance.</strong> A printed QR code costs almost nothing compared with a card terminal.</li>
+<li><strong>Enablers.</strong> Mobile phones, Aadhaar and near-universal accounts.</li>
+</ol>
+<h2 id="other-systems-to-know">Other systems to know</h2>
+<ul>
+<li><strong>BBPS:</strong> interoperable bill payment, live since October 2017.</li>
+<li><strong>NETC / FASTag:</strong> electronic toll collection.</li>
+<li><strong>TReDS:</strong> invoice discounting for MSMEs, <em>without recourse</em> to the seller. Buyers' response was tepid.</li>
+<li><strong>PIDF:</strong> a fund to expand acceptance points in Tier III to VI centres and the north-east, from January 2021.</li>
+</ul>
+<h2 id="challenges-and-benchmarking">Challenges and benchmarking</h2>
+<p>RBI compared India with 20 other countries. India was a leader in e-money, oversight and cost regulation, and weak on card terminals per person, direct debits and digital utility bill payment.</p>
+<p>Barriers: preference for cash, low digital financial literacy, few products for feature phones, fraud, cost and patchy connectivity.</p>
+<h2 id="how-to-answer-on-this-topic">How to answer on this topic</h2>
+<p><strong>Likely question:</strong> <em>Evaluate the factors behind UPI's success and the challenges to sustaining it.</em></p>
+<dl class=outline><div><dt>Position</dt><dd>Success came from public design choices, not from any one app</dd></div><div><dt>Context</dt><dd>Paper share falling from 60% to 3%</dd></div><div><dt>Mechanism</dt><dd>UPI architecture</dd></div><div><dt>Analysis</dt><dd>Interoperability, bank-led trust, low acceptance cost</dd></div><div><dt>Challenges</dt><dd>App concentration, fraud, thin revenue, feature-phone users</dd></div><div><dt>Recommendation</dt><dd>Offline and feature-phone payments, sustainable funding, stronger dispute resolution</dd></div></dl>
+
+<p><strong>Conclusion you can adapt:</strong> India treated payments as a public good and let competition happen above the rail. The next test is sustaining it: security, inclusion and a revenue model.</p><p class="src">Sources: RBI, Payment and Settlement Systems in India 2010–20; FT26-04 (including RBI Payment System Indicators)</p><div class="pn"><a href="digital-payments.html">Previous: Digital payments: models and innovation</a><a href="payment-security.html">Next: Payment security: tokenisation, EMV and e-RUPI</a></div></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#the-institutions">The institutions</a><a href="#payment-rails-compared">Payment rails compared</a><a href="#how-a-upi-payment-works">How a UPI payment works</a><a href="#what-the-numbers-show">What the numbers show</a><a href="#what-is-new-since-the-readings">What is new since the readings</a><a href="#why-the-model-worked">Why the model worked</a><a href="#other-systems-to-know">Other systems to know</a><a href="#challenges-and-benchmarking">Challenges and benchmarking</a><a href="#how-to-answer-on-this-topic">How to answer on this topic</a></nav></div></main>
+<footer><div class="wrap"><p>Student study notes for the course Fintech and the Platform Economy. Summaries are in our own words; check the original readings before quoting.</p><p><a href="../topic-index.html">Index of all topics</a></p></div></footer>
+<script src="../assets/search-index.js"></script><script src="../assets/search.js"></script><script src="../assets/theme.js"></script></body></html>

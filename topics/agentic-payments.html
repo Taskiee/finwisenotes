@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agentic payments: when AI pays for you | Finwise Notes</title><meta name="claude:search" content="How AI agents transact on UPI, who is liable, and what controls are needed."><meta name="description" content="How AI agents transact on UPI, who is liable, and what controls are needed.">
+<script>try{for(const k of["theme","accent"]){const v=localStorage.getItem("site-"+k);if(v)document.documentElement.dataset[k]=v}}catch{}</script><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-root="../"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Finwise Notes</a><nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../topic-index.html">Index</a><a href="../topics/answer-structure.html">Answer guide</a><a href="../topic-index.html#current-topics-2026">Current topics</a><a href="../topics/question-bank.html">Questions</a><a href="../topics/key-figures.html">Key figures</a><a href="../topics/glossary.html">Glossary</a><a href="../index.html#ask">Disclosure demo</a></nav>
+<div class="find"><input type="search" id="q" aria-label="Search all topics" placeholder="Search topics" autocomplete="off"></div><details class="theme"><summary>Theme</summary><div class="theme-box"><fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="light"><span>Light</span></label><label><input type="radio" name="mode" value="dark"><span>Dark</span></label><label><input type="radio" name="mode" value="night"><span>Night</span></label><label><input type="radio" name="mode" value="auto"><span>Auto</span></label></fieldset><fieldset><legend>Colour</legend><label><input type="radio" name="accent" value="teal"><span class=sw data-sw=teal>Teal</span></label><label><input type="radio" name="accent" value="blue"><span class=sw data-sw=blue>Blue</span></label><label><input type="radio" name="accent" value="green"><span class=sw data-sw=green>Green</span></label><label><input type="radio" name="accent" value="plum"><span class=sw data-sw=plum>Plum</span></label><label><input type="radio" name="accent" value="sand"><span class=sw data-sw=sand>Sand</span></label></fieldset></div></details></div>
+<div id="results" hidden><div class="wrap"><p id="count" role="status"></p><ul></ul></div></div></header>
+<main id="main"><div class="pagehead"><div class="wrap"><p class="crumb"><a href="../topic-index.html">Index</a> / <a href="../topic-index.html#current-topics-2026">Current topics 2026</a> / Current topic, Sessions 4 and 5</p><h1>Agentic payments: when AI pays for you</h1><p>How AI agents transact on UPI, who is liable, and what controls are needed.</p></div></div>
+<div class="wrap page"><article><p class=lead>Agentic payments let an AI assistant search, choose and pay within limits set by the user. The technology exists. The open questions are consent, liability and who owns the customer.</p>
+<h2 id="how-it-works-on-upi">How it works on UPI</h2>
+<figure class=d><figcaption>An agentic payment</figcaption><ol class=flow><li><b>Mandate</b>User sets merchant, limit and duration</li><li><b>Intent</b>"Reorder groceries under ₹800"</li><li><b>Agent acts</b>Compares and builds the basket</li><li><b>Payment</b>Runs inside the approved limit</li><li><b>Record</b>User sees it and can revoke</li></ol></figure>
+
+<p>The building blocks are <strong>UPI Circle</strong>, which delegates authority, and <strong>UPI Reserve Pay</strong>, which blocks funds for later use.</p>
+<h2 id="timeline">Timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>October 2025</td>
+<td>NPCI shows an agentic pilot; Razorpay and OpenAI announce a trial</td>
+</tr>
+<tr>
+<td>February 2026</td>
+<td>Razorpay and NPCI launch agentic payments in Claude with Zomato, Swiggy and Zepto</td>
+</tr>
+<tr>
+<td>September 2026</td>
+<td>Reports of an NPCI Unified Agent Protocol for small payments without approval each time</td>
+</tr>
+<tr>
+<td>September 2026</td>
+<td>NPCI launches AiNxt and AtOM tools for building and integrating agents</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>I could not confirm the final terms of the Unified Agent Protocol. Check NPCI before citing it as live.</em></p>
+<h2 id="who-gains-and-who-loses">Who gains and who loses?</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Party</th>
+<th>Gain</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer</td>
+<td>Convenience, better deals</td>
+<td>Unwanted purchases, manipulation</td>
+</tr>
+<tr>
+<td>Merchant</td>
+<td>Higher conversion</td>
+<td>Brand matters less to an agent</td>
+</tr>
+<tr>
+<td>Payment app</td>
+<td>New use case</td>
+<td>Loses the screen, and the customer</td>
+</tr>
+<tr>
+<td>Bank</td>
+<td>More volume</td>
+<td>Disputes over authorisation</td>
+</tr>
+<tr>
+<td>AI platform</td>
+<td>Becomes first point of contact</td>
+<td>Regulated liability</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is Boot et al.'s argument again: a new layer comes between the customer and the financial firm.</p>
+<h2 id="risks-and-controls">Risks and controls</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent misreads intent</td>
+<td>Limits, confirmation for unusual purchases</td>
+</tr>
+<tr>
+<td>Prompt injection from a web page</td>
+<td>Separate instructions from content, approved merchants</td>
+</tr>
+<tr>
+<td>Unclear liability</td>
+<td>Signed mandate and audit trail</td>
+</tr>
+<tr>
+<td>Biased choices</td>
+<td>Disclosure of paid placement</td>
+</tr>
+<tr>
+<td>Fraud at machine speed</td>
+<td>Velocity limits, instant kill switch</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-answer-on-this-topic">How to answer on this topic</h2>
+<p><strong>Likely question:</strong> <em>Analyse how agentic AI will change the payments value chain.</em></p>
+<dl class=outline><div><dt>Context</dt><dd>From one-click to no-click</dd></div><div><dt>Mechanism</dt><dd>Mandate-based flow</dd></div><div><dt>Framework</dt><dd>First point of contact and disintermediation</dd></div><div><dt>Risks</dt><dd>Liability, manipulation, security</dd></div><div><dt>Recommendation</dt><dd>Start with small, repeat purchases and clear liability</dd></div><div><dt>Judgement</dt><dd>Trust in the mandate, not in the model, will decide adoption</dd></div></dl>
+
+<p><strong>Conclusion you can adapt:</strong> When software chooses, the winner is whoever sets the rules it chooses by.</p><p class="src">Sources: <a href="https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/">Razorpay and NPCI, February 2026</a>; <a href="https://inc42.com/buzz/npci-to-launch-agentic-payments-on-upi-report/">Inc42 on the Unified Agent Protocol</a>; <a href="https://www.angelone.in/news/economy/npci-launches-ainxt-and-atom-agentic-ai-platforms-for-upi-ecosystem">Angel One on AiNxt and AtOM</a>; Boot et al. (2021). The risk and control table is general analysis.</p><div class="pn"><a href="digital-rupee-stablecoins.html">Previous: Digital rupee and stablecoins</a><a href="ai-governance.html">Next: Responsible AI in finance: RBI&#x27;s FREE-AI framework</a></div></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#how-it-works-on-upi">How it works on UPI</a><a href="#timeline">Timeline</a><a href="#who-gains-and-who-loses">Who gains and who loses?</a><a href="#risks-and-controls">Risks and controls</a><a href="#how-to-answer-on-this-topic">How to answer on this topic</a></nav></div></main>
+<footer><div class="wrap"><p>Student study notes for the course Fintech and the Platform Economy. Summaries are in our own words; check the original readings before quoting.</p><p><a href="../topic-index.html">Index of all topics</a></p></div></footer>
+<script src="../assets/search-index.js"></script><script src="../assets/search.js"></script><script src="../assets/theme.js"></script></body></html>
