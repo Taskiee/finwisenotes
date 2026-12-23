@@ -331,6 +331,9 @@ Pick a question, plan for one minute, then compare your plan with the outline on
 3. Use the BACCM to assess an insurer joining Bima Sugam. See [BACCM](baccm.html) and [Bima Sugam](bima-sugam.html).
 4. Design an evaluation framework for an AI fraud model. See [Solution evaluation](solution-evaluation.html) and [Fraud](payment-fraud.html).
 
+## Framework Guideline
+Prepare a comprehensive 20-mark MBA exam answer of approximately 1,000 words, strictly aligned with the uploaded course outline. Structure it using numbered headings (1, 1.1, 2, 2.1, etc.). Include: 1. Introduction and context, 2. Core concepts and theoretical frameworks, 3. Working mechanism with a flowchart, 4. Business model and practical application, 5. Advantages and value creation, 6. Limitations and risks, 7. Comparative analysis with tables, 8. Relevant real-world case study, 9. Managerial recommendations, and 10. Strong conclusion. Include technical terminology, meaningful infographics, labelled diagrams and analytical tables. Prioritise application, critical evaluation and managerial insights. Cite web sources.
+
 Sources: your course outline and the topics on this site
 === key-figures | Reference | Key figures by topic | Reference | Numbers worth remembering, each with its date and source.
 Quote a number only with its date and source. One precise figure that supports your argument is worth more than five that do not.
