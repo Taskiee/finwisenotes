@@ -1,5 +1,5 @@
 @font-face{font-family:"Libre Franklin";src:url(libre-franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--field:light-dark(#fff,#0e1212);--bg:light-dark(#fff,#151a1a);--soft:light-dark(#ffe9e3,#262021);--ink:light-dark(#1a1817,#f1ece8);--mute:light-dark(#5c5653,#b5aca7);--line:light-dark(#dcd3cf,#3b3b3a);--teal:light-dark(#0b6670,#6cc3cb);--band:light-dark(#0b5c65,#0d3b41);--claret:light-dark(#990f3d,#f58aa8);--mark:light-dark(#ffd9a8,#6b4310)}
+:root{color-scheme:light;--bg:light-dark(#fff,#151a1a);--soft:light-dark(#ffe9e3,#262021);--ink:light-dark(#1a1817,#f1ece8);--mute:light-dark(#5c5653,#b5aca7);--line:light-dark(#dcd3cf,#3b3b3a);--teal:light-dark(#0b6670,#6cc3cb);--band:light-dark(#0b5c65,#0d3b41);--claret:light-dark(#990f3d,#f58aa8);--mark:light-dark(#ffd9a8,#6b4310)}
 :root[data-theme=auto]{color-scheme:light dark}:root[data-theme=dark],:root[data-theme=night]{color-scheme:dark}
 /* colour themes: light value, then dark value */
 :root[data-accent=blue]{--teal:light-dark(#1f4fb0,#8fb8ff);--band:light-dark(#1b3f8b,#172c57);--claret:light-dark(#a3400b,#ffb07a);--soft:light-dark(#e8effb,#1c212b)}
@@ -7,7 +7,7 @@
 :root[data-accent=plum]{--teal:light-dark(#7a2e78,#dca0da);--band:light-dark(#5b2360,#3d1f42);--claret:light-dark(#0b6670,#7ccbd3);--soft:light-dark(#f6eaf5,#251d26)}
 :root[data-accent=sand]{--bg:light-dark(#fffbf3,#181613);--teal:light-dark(#7a4a12,#e3b57c);--band:light-dark(#5e3b16,#3f2c17);--claret:light-dark(#8f2d1f,#f39a86);--soft:light-dark(#f7eddd,#26211a)}
 /* night: true black with softer text */
-:root[data-theme=night]{--bg:#000;--field:#0b0b0b;--soft:#0f0f0f;--ink:#d6d0cb;--mute:#a29a95;--line:#2b2b2b}
+:root[data-theme=night]{--bg:#000;--soft:#0f0f0f;--ink:#d6d0cb;--mute:#a29a95;--line:#2b2b2b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:88px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
@@ -107,34 +107,3 @@ footer a{color:#fff}footer p{margin:0;max-width:60ch}
 @media(max-width:600px){body{font-size:16px}.bar{gap:8px 10px}.theme summary{padding:0 11px}.theme-box{max-height:calc(100vh - 90px);overflow-y:auto}table{font-size:14px}th,td{padding:8px}.wide table{min-width:560px}.flow{grid-template-columns:1fr}.flow li:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;border:6px solid transparent;border-top:9px solid var(--claret);border-bottom:0}.outline div{grid-template-columns:1fr}.stack-bar span{padding-inline:4px;font-size:.78rem}.stack-bar b{font-size:1rem}}
 @media print{header.top,footer,.toc,.pn{display:none}.page{display:block}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
-/* Ask AI: follows the page theme */
-#ask{padding-bottom:60px}
-.ask{background:var(--bg);color:var(--ink);border:1.5px solid var(--teal);border-radius:6px;padding:26px 28px 10px}
-.ask h2{margin:0 0 4px}.ask .ask-sub{margin:0 0 18px;color:var(--mute);max-width:70ch}
-.ask label{font-weight:700}.ask-row{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;margin-bottom:6px}
-.ask-row small,.ask label.ask-hint{font-weight:400;color:var(--mute);font-size:.86rem}
-.ask textarea,.ask input[type=password]{display:block;width:100%;font:16px/1.55 "Libre Franklin",Arial,sans-serif;color:var(--ink);background:var(--field);border:1.5px solid var(--mute);border-radius:4px;padding:12px 14px}
-.ask textarea{resize:vertical}#ask-q{min-height:150px}#ask-i{min-height:170px}
-.ask details{margin-top:16px}.ask summary{cursor:pointer;font-weight:700;padding:6px 0}
-.ask input[type=password]{height:44px;max-width:320px}
-.ask-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:18px}
-.ask button{font:650 .95rem "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 18px;border-radius:4px;border:1.5px solid var(--teal);background:none;color:var(--teal);cursor:pointer}
-.ask button:hover{background:color-mix(in srgb,var(--teal) 14%,transparent)}.ask #ask-go{background:var(--teal);color:var(--bg);font-weight:750;padding:0 26px}.ask #ask-go:hover{background:color-mix(in srgb,var(--teal) 85%,var(--ink))}.ask #ask-go:disabled{opacity:.55;cursor:wait}
-.ask .ask-check{font-weight:400;display:flex;align-items:center;gap:9px;min-height:44px}.ask-check input{width:19px;height:19px;accent-color:var(--teal);margin:0}
-#ask-msg{margin:0;flex:1 1 260px;color:var(--mute)}#ask-msg.ask-err{color:var(--claret);font-weight:600}
-#ask-out article{max-width:none;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);outline:0;scroll-margin-top:100px;overflow-wrap:anywhere}
-#ask-out article p,#ask-out article li{max-width:none}
-.ask-asked{font-weight:700;white-space:pre-wrap;margin:0 0 12px;max-height:7.5em;overflow:auto;color:var(--mute)}
-.ask-tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-.ask-body h3{font-size:1.25rem}.ask-body>:first-child{margin-top:0}
-.ask h4{margin:1.3rem 0 .4rem;font-size:1.02rem}
-.ask-src{padding-left:26px;margin:0}.ask-src li{margin-bottom:8px}.ask-src small{display:block;color:var(--mute);font-size:.84rem}
-.ask-notes{font-size:.92rem;color:var(--mute);margin:14px 0 0}
-@media(max-width:600px){.ask{padding:18px 16px}.ask #ask-go{width:100%}#ask-msg{flex-basis:100%}#ask-msg:empty{display:none}}
-.ask-answer{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.ask-answer>h3{margin:0 0 6px;font-size:1.25rem}#ask-empty{margin:0;color:var(--mute)}.ask-box{min-height:150px;background:var(--field);border:1.5px solid var(--mute);border-radius:4px;padding:16px 18px}
-.ask[data-view=u] .only-d{display:none}.ask[data-view=u] .ask-answer{border-top:0;padding-top:0}
-.demo-bar{position:sticky;bottom:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;background:var(--bg);border-top:1px solid var(--line);margin-top:18px;padding:10px 0}
-.demo-bar p{margin:0;font-size:.92rem;color:var(--mute)}.demo-bar label{font-weight:400;font-size:.92rem}
-.demo-bar select{font:600 .92rem "Libre Franklin",Arial,sans-serif;min-height:40px;margin-left:6px;padding:0 10px;border:1.5px solid var(--mute);border-radius:4px;background:var(--field);color:var(--ink)}
-#ask-out article:first-child{margin-top:8px;padding-top:0;border-top:0}
