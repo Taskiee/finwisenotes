@@ -79,6 +79,79 @@ Allow about one minute to plan and 10 to 12 minutes to write each one, adjusted 
 5. A conclusion that repeats the introduction
 
 Sources: your course preparation notes
+=== framework-guideline | Answer guide | Framework Guideline: the ten-part answer | Answer guides | A fixed 1,000-word structure for 20 marks, with a word budget and the point each part must make.
+A 20-mark answer of about 1,000 words, in ten numbered parts. It should follow the course outline closely and put application, critical evaluation and managerial insight ahead of description.
+
+*This is a preparation framework, not an official marking scheme.*
+
+## The ten parts and their word budget
+| Part | What it must do | Words |
+|---|---|---|
+| 1. Introduction and context | Define the topic, say why it matters now, state your position | 80 |
+| 2. Core concepts and frameworks | Name one or two theories and use the technical terms correctly | 110 |
+| 3. Working mechanism | Draw a flowchart, then explain it in two or three sentences | 90 |
+| 4. Business model and application | Who pays, who earns, and how it runs in practice | 130 |
+| 5. Advantages and value creation | Value for customers, firms and the system | 100 |
+| 6. Limitations and risks | Operational, technological and regulatory limits | 110 |
+| 7. Comparative analysis | One table, followed by a sentence on what it shows | 110 |
+| 8. Real-world case | One company: what it did, the result, the lesson | 110 |
+| 9. Managerial recommendations | Two or three specific actions, each with a reason | 100 |
+| 10. Conclusion | Answer the question directly | 60 |
+| **Total** | | **1,000** |
+
+Parts 4 to 9 take about two thirds of the words, because that is where you apply and judge.
+
+## Numbering to use
+| Heading | Example on UPI |
+|---|---|
+| 1. Introduction and context | |
+| 1.1 Definition | What UPI is |
+| 1.2 Position | Where you stand on the question |
+| 2. Core concepts and frameworks | |
+| 2.1 Network effects | More payers attract more merchants |
+| 2.2 Institutional voids | Low card acceptance in small shops |
+
+Use sub-headings only in parts with two distinct points. Too many break up the argument.
+
+## Flowchart for part 3
+Keep it to four or five labelled steps. This one shows a UPI payment.
+
+::: flow A UPI payment in five steps
+Payer app | The customer approves with a PIN
+Payer's bank | Checks and debits the account
+NPCI switch | Routes the instruction between banks
+Payee's bank | Credits the merchant
+Confirmation | Both sides are notified
+:::
+
+## Table for part 7
+Compare on criteria that decide the question. Three or four rows are enough.
+
+| Criterion | Option A | Option B | What it means |
+|---|---|---|---|
+| Cost to serve | | | Who can be served profitably |
+| Reach | | | Which customers gain access |
+| Risk | | | What needs a control |
+| Revenue model | | | Whether it can last |
+
+## Final check
+- Every part links back to the question.
+- Technical terms are used correctly and explained once.
+- Diagrams have a title and labelled steps.
+- Figures carry a date and a source.
+- At least one limitation is weighed, not only listed.
+- Recommendations say who should act and why.
+- The conclusion gives a judgement, not a summary.
+
+## Shorter answers
+| Marks | Words | What to change |
+|---|---|---|
+| 10 | About 500 | Merge parts 2 and 3, and parts 5 and 6; drop the table |
+| 15 | About 750 | Keep all ten parts; cut each by about a quarter |
+| 20 | About 1,000 | Use the full framework |
+
+Sources: your course preparation notes
+
 === visuals-and-tables | Answer guide | Diagrams and tables that earn marks | Answer guides | Six diagrams and five table formats to practise, and which topic each one suits.
 A diagram earns marks when it shows a mechanism or relationship that prose would take a paragraph to explain. Practise six and you can cover all 18 sessions.
 
